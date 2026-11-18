@@ -1,0 +1,19 @@
+# Weather stations used in the course (DWD stations, metadata from the DWD station list)
+# Source: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/KL_Tageswerte_Beschreibung_Stationen.txt
+# License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Data basis: Deutscher Wetterdienst, values selected and converted.
+# Processing: course codes, setting and note added by hand.
+# Columns:
+#   station_id     course code
+#   dwd_id         DWD station id
+#   name           station name
+#   lat            latitude, deg N
+#   lon            longitude, deg E
+#   elevation_m    m above sea level
+#   setting        rough surroundings
+#   note           what the station measures / remarks
+station_id,dwd_id,name,lat,lon,elevation_m,setting,note
+KLE,02629,Kleve,51.7612,6.0954,46,rural,"small town (HSRW campus Kleve), record since 1904; no wind, no sunshine"
+GEL,01590,Geldern-Walbeck,51.4942,6.2463,37,rural,village; no wind
+DUI,13670,Duisburg-Baerl,51.5088,6.7018,24,suburban,"Rhine meadows at the edge of Duisburg, ~10 km east of the HSRW campus Kamp-Lintfort, since 2007; no wind, no sunshine"
+DUS,01078,Düsseldorf,51.296,6.7686,37,airport,"airport, all elements"
+ESS,01303,Essen-Bredeney,51.4041,6.9677,150,urban,"residential district on a hill, all elements incl. sunshine and radiation, radiosonde station"
